@@ -1,0 +1,34 @@
+# Go
+bin/
+*.exe
+*.test
+*.out
+coverage.out
+*.coverprofile
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+terraform.tfvars
+terraform.tfvars.json
+
+# Local/dev env files
+.env
+.env.*
+
+# IDEs / editors
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+
