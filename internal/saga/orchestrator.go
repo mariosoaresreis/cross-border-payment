@@ -174,6 +174,9 @@ func (o *Orchestrator) Submit(ctx context.Context, req SubmitRequest) (*payment.
 			Value:    req.SourceAmount,
 			Currency: req.SourceCurrency,
 		},
+		Destination: payment.CurrencyAmount{
+			Currency: req.TargetCurrency,
+		},
 		Status:    payment.StatusSubmitted,
 		CreatedAt: o.clock(),
 		UpdatedAt: o.clock(),
